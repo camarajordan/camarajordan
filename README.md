@@ -4,8 +4,8 @@
 
 Tecnólogo em Banco de Dados pela PUC Minas. Trabalho transformando dados operacionais e públicos em modelos dimensionais confiáveis, pipelines reprodutíveis e painéis claros para tomada de decisão, com atenção rigorosa à **LGPD** e à **anonimização em saúde (ISO/IEC 20889:2018)**.
 
-- **Portfólio ao vivo:** [camarajordan.github.io/camarajordan-dev](https://camarajordan.github.io/camarajordan-dev/) *(domínio `camarajordan.dev` em configuração de DNS)*
-- **Demonstração interativa (UPA Lagoa Santa, base anonimizada):** [abrir painel web](https://camarajordan.github.io/camarajordan-dev/demos/upa-lagoa-santa.html)
+- **Portfólio ao vivo:** [camarajordan.dev](https://camarajordan.dev/)
+- **Demonstração interativa (UPA Lagoa Santa, base anonimizada):** [abrir painel web](https://camarajordan.dev/demos/upa-lagoa-santa.html)
 
 ---
 
@@ -34,4 +34,4 @@ Tecnólogo em Banco de Dados pela PUC Minas. Trabalho transformando dados operac
 ## Contato
 
 - **WhatsApp:** [(31) 97160-1204](https://wa.me/5531971601204)
-- **Portfólio:** [camarajordan.github.io/camarajordan-dev](https://camarajordan.github.io/camarajordan-dev/)
+- **Portfólio:** [camarajordan.dev](https://camarajordan.dev/)
